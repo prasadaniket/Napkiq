@@ -1,4 +1,8 @@
-# Napkiq
+<div align="center">
+  <img src="logo.png" alt="Napkiq Logo" width="120" />
+  <h1>Napkiq</h1>
+  <p><strong>Powered by UniCord Tech</strong></p>
+</div>
 
 > **This repository has moved.**
 
