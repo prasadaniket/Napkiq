@@ -17,6 +17,7 @@
   <img src="https://img.shields.io/badge/Status-Moved-orange?style=flat-square" alt="Status: moved" />
   <img src="https://img.shields.io/badge/License-Proprietary-lightgrey?style=flat-square" alt="License: proprietary" />
   <img src="https://img.shields.io/badge/Made%20in-India-FF9933?style=flat-square" alt="Made in India" />
+  <img src="https://img.shields.io/badge/Commits-85-2ea44f?style=flat-square&logo=git&logoColor=white" alt="85 commits" />
 </p>
 
 </div>
@@ -27,6 +28,8 @@
 > **This repository has moved.** Napkiq is now developed and maintained by **UniCord** in a private repository:
 > **[github.com/unicord-co/Napkiq](https://github.com/unicord-co/Napkiq)**.
 > This repository is archived and is no longer updated.
+>
+> Its full development history of **85 commits** (19 April – 23 July 2026) has been preserved in the new repository.
 
 ---
 
